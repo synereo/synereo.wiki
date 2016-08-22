@@ -7,7 +7,7 @@ $ sbt "gloseval/run --help"
 ...
 [info] Running com.biosimilarity.evaluator.spray.Boot --help
 [info] GLoSEval Alpha
-[info] Usage: GLoSEval [start|import|reset] [options]
+[info] Usage: gloseval [start|import|reset] [options]
 [info] 
 [info]   --help                   prints this usage text
 [info] 
