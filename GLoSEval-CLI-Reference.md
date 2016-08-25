@@ -18,7 +18,7 @@ $ sbt "gloseval/run --help"
 [info]   Generate a TLS Certificate
 [info]   --self-signed            Generate a self-signed certificate.
 [info] 
- [info] Command: import [options]
+[info] Command: import [options]
 [info]   Reset the Database, Start GLoSEval, and run the Importer
 [info]   -f, --file <file>        file to import.
 [info] 
