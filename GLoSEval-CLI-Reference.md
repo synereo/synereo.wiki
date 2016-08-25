@@ -47,7 +47,7 @@ $ sbt "gloseval/run start"
 
 To stop the running server, press CTRL-C.
 
-## Generate a TLS certificate
+## Generating a TLS certificate
 
 ```
 sbt gloseval/run gencert --self-signed
