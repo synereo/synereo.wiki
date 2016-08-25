@@ -50,7 +50,7 @@ To stop the running server, press CTRL-C.
 ## Generating a TLS certificate
 
 ```
-sbt gloseval/run gencert --self-signed
+sbt "gloseval/run gencert --self-signed"
 ```
 
 ## Running the Importer
