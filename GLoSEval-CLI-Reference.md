@@ -13,8 +13,12 @@ $ sbt "gloseval/run --help"
 [info] 
 [info] Command: start
 [info]   Start GLoSEval
+[info]
+[info] Command: gencert [options]
+[info]   Generate a TLS Certificate
+[info]   --self-signed            Generate a self-signed certificate.
 [info] 
-[info] Command: import [options]
+ [info] Command: import [options]
 [info]   Reset the Database, Start GLoSEval, and run the Importer
 [info]   -f, --file <file>        file to import.
 [info] 
@@ -42,6 +46,12 @@ $ sbt "gloseval/run start"
 ```
 
 To stop the running server, press CTRL-C.
+
+## Generate a TLS certificate
+
+```
+sbt gloseval/run gencert --self-signed
+```
 
 ## Running the Importer
 
