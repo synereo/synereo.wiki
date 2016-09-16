@@ -14,9 +14,13 @@ This is pre-release (alpha version) software and any feature may change without 
 ### Getting compiled binaries (Current version is 0.72amp)
 Please make sure to match the UI and Backend versions
 Download the latest compiled binaries from 
+
 UI: https://github.com/LivelyGig/ProductWebUI/releases
+
 Backend: https://github.com/synereo/synereo/releases
+
 Config: https://raw.githubusercontent.com/synereo/synereo/staging/gloseval/eval.conf 
+
 Log:: https://raw.githubusercontent.com/synereo/synereo/staging/gloseval/log.properties
 
 ### Setting up binaries
