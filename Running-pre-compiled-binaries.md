@@ -34,7 +34,7 @@ bin/gloseval gencert --self-signed
 bin/gloseval
 
 ## Accessing the application
-Visit https://<machine_ip>:9876/
+Visit https://< machine_ip  >:9876/
 On login prompt provide admin@localhost as username and a as password.
 
 ## Notes
