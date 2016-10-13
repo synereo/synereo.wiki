@@ -1,3 +1,5 @@
+**NOTE**: historical; for reference purposes only
+
 # GLoSEval "headed" node
 
 * MongoDB must be running locally on port 27017
